@@ -1,6 +1,6 @@
 {
   "name": "Google Pollen",
-  "content_in_root": true,
+  "content_in_root": false,
   "domains": ["pollen"],
   "homeassistant": "2023.4.0",
   "render_readme": true,
