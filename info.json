@@ -1,0 +1,10 @@
+{
+  "name": "Google Pollen",
+  "content_in_root": true,
+  "domains": ["pollen"],
+  "homeassistant": "2023.4.0",
+  "render_readme": true,
+  "category": "integration",
+  "zip_release": true,
+  "country": ["NO"]
+}

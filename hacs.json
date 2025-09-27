@@ -1,7 +1,0 @@
-{
-  "name": "Google pollen",
-  "homeassistant": "2023.4",
-  "zip_release": true,
-  "filename": "google-pollen.zip",
-  "country": ["NO"]
-}
